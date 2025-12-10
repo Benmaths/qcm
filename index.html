@@ -221,7 +221,7 @@ function lancerQCM(id){
   if(!currentQCM){alert('QCM introuvable'); return}
   // Vérifier autorisation
   if(currentQCM.autorises && currentQCM.autorises.length>0 && !currentQCM.autorises.includes(currentUser)){
-    alert('Vous n\\'êtes pas autorisé à faire ce QCM.'); return;
+    alert('Vous n\'êtes pas autorisé à faire ce QCM'); return;
   }
   document.getElementById('menu-section').classList.add('hidden');
   document.getElementById('qcm-section').classList.remove('hidden');
